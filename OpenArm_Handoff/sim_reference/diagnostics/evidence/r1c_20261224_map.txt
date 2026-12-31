@@ -1,0 +1,72 @@
+2026-12-24T00:05:03+08:00
+7.0.0-44-generic
+can0
+DEVPATH=/devices/pci0000:00/0000:00:14.0/usb1/1-10/1-10.2/1-10.2:1.0/net/can0
+ID_NET_DRIVER=gs_usb
+ID_SERIAL_SHORT=LAB_USB_CAN_SERIAL_B
+ID_PATH=pci-0000:00:14.0-usb-0:10.2:1.0
+ID_NET_LINK_FILE=/usr/lib/systemd/network/73-usb-net-by-mac.link
+ID_NET_NAME=can0
+can1
+DEVPATH=/devices/pci0000:00/0000:00:14.0/usb1/1-10/1-10.1/1-10.1:1.0/net/can1
+ID_NET_DRIVER=gs_usb
+ID_SERIAL_SHORT=LAB_USB_CAN_SERIAL_A
+ID_PATH=pci-0000:00:14.0-usb-0:10.1:1.0
+ID_NET_LINK_FILE=/usr/lib/systemd/network/73-usb-net-by-mac.link
+ID_NET_NAME=can1
+[Match]
+Path=*-usb-*
+
+[Link]
+NamePolicy=mac
+Visible rules, link files
+/etc/systemd/network:
+
+/etc/udev/rules.d/:
+70-snap.firefox.rules
+70-snap.firmware-updater.rules
+70-snap.network-manager.rules
+70-snap.snap-store.rules
+70-snap.snapd-desktop-integration.rules
+70-snap.snapd.rules
+70-snap.thunderbird.rules
+99-k4a.rules
+
+/run/systemd/network:
+10-netplan-NM-1091d171-47fb-45ec-8f86-748d50965e88.link
+10-netplan-NM-dae4f880-01c3-4d5d-935b-c5e11263829b.link
+Local source and configuration compared to 2026-12-23 inputs
+../trajectory_client.py: OK
+../arm_checks.py: OK
+../ik_control_node.py: OK
+../check_kinematics.py: OK
+../motion_recorder.py: OK
+../motion_checks.py: OK
+../arm_only_bringup.launch.py: OK
+../arm_only_config/real.urdf: OK
+../arm_only_config/controllers.yaml: OK
+../arm_only_config/controllers_100hz.yaml: OK
+../openarm_v20_bimanual.urdf: OK
+/home/openarm/openarm_ws/build/openarm_hardware/libopenarm_hardware.so: OK
+/usr/lib/x86_64-linux-gnu/libopenarm_can.so.1.4.1: OK
+/opt/ros/jazzy/lib/libjoint_trajectory_controller.so: OK
+/home/openarm/openarm_ws/build/openarm_hardware/libopenarm_hardware.so
+2db968a98e964d0bfd82e85f2a583d8dbb64ed67c5126c7c398004aed343f3d8  /home/openarm/openarm_ws/install/openarm_hardware/lib/libopenarm_hardware.so
+/usr/lib/x86_64-linux-gnu/libopenarm_can.so.1.4.1
+534af3a0e9f6e914f809a49f3d79c987e9235dbafbbcfbda133d7e061fda6782  /usr/lib/x86_64-linux-gnu/libopenarm_can.so.1.4.1
+/opt/ros/jazzy/lib/libjoint_trajectory_controller.so
+be5146a84b2d508860394a098f79ac6c5665504f082d49915ce8027b277baa31  /opt/ros/jazzy/lib/libjoint_trajectory_controller.so
+libopenarm-can1:amd64	1.4.1-1.ubuntu24.04.1
+ros-jazzy-controller-manager	4.50.0-1noble.20261105.140731
+ros-jazzy-joint-trajectory-controller	4.43.1-1noble.20261105.142658
+Hardware source and header match
+/home/openarm/openarm_ws/src/openarm_description/assets/robot/openarm_v2.0/urdf/openarm_v20.urdf.xacro
+/home/openarm/openarm_ws/src/openarm_description/assets/common/robot.xacro
+/home/openarm/openarm_ws/src/openarm_description/assets/common/ros2_control.xacro
+URDF and formatted XML trees match
+rate 100
+openarm_right_hardware_interface openarm_hardware/OpenArmHW {'arm_type': 'v20', 'arm_prefix': 'right_', 'hand': 'false', 'ee_type': 'pinch_gripper', 'kp1': '70.0', 'kp2': '70.0', 'kp3': '70.0', 'kp4': '60.0', 'kp5': '10.0', 'kp6': '10.0', 'kp7': '10.0', 'kd1': '2.75', 'kd2': '2.5', 'kd3': '2.0', 'kd4': '2.0', 'kd5': '0.7', 'kd6': '0.6', 'kd7': '0.5', 'kp_hand': '5.0', 'kd_hand': '0.1', 'can_interface': 'can0', 'can_fd': 'False'}
+joint names agree ['openarm_right_joint1', 'openarm_right_joint2', 'openarm_right_joint3', 'openarm_right_joint4', 'openarm_right_joint5', 'openarm_right_joint6', 'openarm_right_joint7'] ['position'] ['position'] none
+openarm_left_hardware_interface openarm_hardware/OpenArmHW {'arm_type': 'v20', 'arm_prefix': 'left_', 'hand': 'false', 'ee_type': 'pinch_gripper', 'kp1': '70.0', 'kp2': '70.0', 'kp3': '70.0', 'kp4': '60.0', 'kp5': '10.0', 'kp6': '10.0', 'kp7': '10.0', 'kd1': '2.75', 'kd2': '2.5', 'kd3': '2.0', 'kd4': '2.0', 'kd5': '0.7', 'kd6': '0.6', 'kd7': '0.5', 'kp_hand': '5.0', 'kd_hand': '0.1', 'can_interface': 'can1', 'can_fd': 'False'}
+joint names agree ['openarm_left_joint1', 'openarm_left_joint2', 'openarm_left_joint3', 'openarm_left_joint4', 'openarm_left_joint5', 'openarm_left_joint6', 'openarm_left_joint7'] ['position'] ['position'] none
+Read-only and recording script syntax valid

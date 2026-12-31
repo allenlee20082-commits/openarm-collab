@@ -1,0 +1,11 @@
+ROS right only. Output changes: 881 t(s) 7.548481084 25.128652413 max ROS dt (ms) 10.470662999999547
+Analyze one move per capture. Final window includes any residual drift.
+last reference XYZ m [ 0.01000001 -0.1525      0.2659994 ] last measured FK [ 0.01182159 -0.15538976  0.26557165]
+last 0.5s vs reference max joint deg, mm, rotation deg 0.8732930940602373 3.4426500583335713 0.6058461815821192
+J1: peak deg/s 9.4444 events 19 max abs error 0.9729 deg median final Nm -0.8835
+J2: peak deg/s 1.8889 events 0 max abs error 0.4213 deg median final Nm -0.5934
+J3: peak deg/s 0.4197 events 0 max abs error 0.2407 deg median final Nm 0.2667
+J4: peak deg/s 13.2921 events 28 max abs error 1.2503 deg median final Nm 0.8684
+J5: peak deg/s 2.0987 events 0 max abs error 0.2410 deg median final Nm 0.0317
+J6: peak deg/s 11.3332 events 25 max abs error 1.1343 deg median final Nm 0.0659
+J7: peak deg/s 2.0987 events 0 max abs error 0.3001 deg median final Nm -0.0611

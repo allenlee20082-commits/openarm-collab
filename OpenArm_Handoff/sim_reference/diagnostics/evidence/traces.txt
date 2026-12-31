@@ -1,0 +1,9 @@
+Controller samples, joint samples, max skew in motion (ms) 8034 8033 0.15605400000140435
+both buses max 10.247631
+J4 t, qref, out, fb, error, velocity, effort 9.85861 1.158039 1.171173 0.513638 -0.6444 -0.139916 0.649573
+J4 t, qref, out, fb, error, velocity, effort 10.278682 1.45351 1.468586 0.535495 -0.918015 0.139916 0.923077
+J4 t, qref, out, fb, error, velocity, effort 10.318571 1.483752 1.499007 0.819635 -0.664117 13.292061 0.294017
+J4 t, qref, out, fb, error, velocity, effort 10.378509 1.529781 1.545301 1.234917 -0.294864 -0.419749 0.294017
+J4 pre-event effort decreases 3 of 42
+motion peak reference-FK mm deg 4.6039201457063905 1.3388361810943765
+post 26s FK A mm range [3.30716194 3.44273109 3.44273109]

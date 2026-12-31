@@ -1,0 +1,61 @@
+/home/openarm/openarm_ws/src/openarm_ros2/openarm_hardware/src/openarm_simple_hardware.cpp: In member function ‘virtual hardware_interface::CallbackReturn openarm_hardware::OpenArmHW::on_init(const hardware_interface::HardwareInfo&)’:
+/home/openarm/openarm_ws/src/openarm_ros2/openarm_hardware/src/openarm_simple_hardware.cpp:125:51: warning: ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn hardware_interface::HardwareComponentInterface::on_init(const hardware_interface::HardwareInfo&)’ is deprecated: Use on_init(const HardwareComponentInterfaceParams & params) instead. [-Wdeprecated-declarations]
+  125 |   if (hardware_interface::SystemInterface::on_init(info) !=
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+In file included from /opt/ros/jazzy/include/hardware_interface/hardware_interface/system_interface.hpp:18,
+                 from /home/openarm/openarm_ws/src/openarm_ros2/openarm_hardware/include/openarm_hardware/openarm_simple_hardware.hpp:26,
+                 from /home/openarm/openarm_ws/src/openarm_ros2/openarm_hardware/src/openarm_simple_hardware.cpp:15:
+/opt/ros/jazzy/include/hardware_interface/hardware_interface/hardware_component_interface.hpp:144:26: note: declared here
+  144 |   virtual CallbackReturn on_init(const HardwareInfo & hardware_info);
+      |                          ^~~~~~~
+2026-12-23T23:08:56.875336
+openarm_ros2 57576b7cfad25b0038eb0c3fdac97e1b20720688 status 
+openarm_description 1717c4fa8948cb8156fb1eea48307f5634a269e2 status 
+libopenarm-can-dev:amd64	1.4.1-1.ubuntu24.04.1
+libopenarm-can1:amd64	1.4.1-1.ubuntu24.04.1
+ros-jazzy-controller-manager	4.50.0-1noble.20261105.140731
+ros-jazzy-hardware-interface	4.50.0-1noble.20261105.130006
+ros-jazzy-joint-trajectory-controller	4.43.1-1noble.20261105.142658
+dpkg verification 
+Headers versus PPA 
+/home/openarm/openarm_ws/src/openarm_ros2/openarm_hardware/src/openarm_simple_hardware.cpp e9b6379ad6e872b87373e59cfa036d47fb3ebc09673445092bd9c661e22cc757
+/home/openarm/openarm_ws/build/openarm_hardware/CMakeFiles/openarm_hardware.dir/src/openarm_simple_hardware.cpp.o 12e7341c8ff8999db1e6809e8b58a8b0c0177c67b5fc8e9574152f04938f4cde
+
+/home/openarm/openarm_ws/build/openarm_hardware/libopenarm_hardware.so 2db968a98e964d0bfd82e85f2a583d8dbb64ed67c5126c7c398004aed343f3d8
+    Build ID: 80a0e620f8b8c846d1dc2ec8a5549ac4e34d94c9
+/usr/lib/x86_64-linux-gnu/libopenarm_can.so.1.4.1 534af3a0e9f6e914f809a49f3d79c987e9235dbafbbcfbda133d7e061fda6782
+    Build ID: b04147613386dfaf021e58c2a76b0faf4b225418
+/opt/ros/jazzy/lib/libjoint_trajectory_controller.so be5146a84b2d508860394a098f79ac6c5665504f082d49915ce8027b277baa31
+    Build ID: 04f424887a7be2f762d6e39a89460a7bebd49e25
+Private .o 12e7341c8ff8999db1e6809e8b58a8b0c0177c67b5fc8e9574152f04938f4cde identical True
+Private .so 2db968a98e964d0bfd82e85f2a583d8dbb64ed67c5126c7c398004aed343f3d8 identical True
+prefix /home/openarm/openarm_ws/install/openarm_hardware
+	libopenarm_can.so.1 => /lib/x86_64-linux-gnu/libopenarm_can.so.1 (0x00007be421b3a000)
+ros2_control_node_11455_1797948340876.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_13884_1797948970946.log ['100'] goals 2 overrun msgs 0 fifo fail True
+ros2_control_node_20215_1797950705632.log ['100'] goals 2 overrun msgs 0 fifo fail True
+ros2_control_node_30088_1797953131493.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_35503_1797956451501.log ['100'] goals 2 overrun msgs 0 fifo fail True
+ros2_control_node_39253_1797957020084.log ['100'] goals 2 overrun msgs 0 fifo fail True
+ros2_control_node_60775_1798019106397.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_62943_1798019474683.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_64590_1798020533369.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_65787_1798020727433.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_67291_1798021135130.log ['100'] goals 2 overrun msgs 0 fifo fail True
+ros2_control_node_74522_1798038249156.log ['100'] goals 2 overrun msgs 0 fifo fail True
+ros2_control_node_7635_1797947714786.log ['100'] goals 3 overrun msgs 0 fifo fail True
+ros2_control_node_792531_1797614150122.log ['750'] goals 0 overrun msgs 18 fifo fail True
+ros2_control_node_792852_1797614551478.log ['750'] goals 0 overrun msgs 20 fifo fail True
+ros2_control_node_793367_1797615395711.log ['750'] goals 0 overrun msgs 21 fifo fail True
+ros2_control_node_793914_1797615956052.log ['750'] goals 3 overrun msgs 0 fifo fail True
+ros2_control_node_873491_1797924834842.log ['750'] goals 0 overrun msgs 0 fifo fail True
+ros2_control_node_888063_1797932725218.log ['750'] goals 0 overrun msgs 0 fifo fail True
+ros2_control_node_888156_1797932756874.log ['750'] goals 0 overrun msgs 16 fifo fail True
+ros2_control_node_889813_1797933594052.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_892351_1797935549928.log ['100'] goals 0 overrun msgs 0 fifo fail True
+ros2_control_node_892952_1797935666751.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_895308_1797936536933.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_898275_1797942290527.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_901585_1797943202966.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_935888_1797945483628.log ['100'] goals 1 overrun msgs 0 fifo fail True
+ros2_control_node_967698_1797947344020.log ['100'] goals 0 overrun msgs 0 fifo fail True

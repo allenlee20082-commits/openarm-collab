@@ -1,0 +1,28 @@
+Counts {'can0/mit_tx': 9352, 'can0/feedback': 9352, 'can1/mit_tx': 9352, 'can1/feedback': 9352} Review {}
+Offline packet checks only. Does not identify the physical arm or certify motion safety.
+ROS right only. Output changes: 0 t(s) 0.468457095 10.358418998 max ROS dt (ms) 10.324218000000052
+Analyze one move per capture. Final window includes any residual drift.
+last reference XYZ m [ 0.02000001 -0.16        0.27099979] last measured FK [ 0.02221602 -0.15553315  0.27032762]
+last 0.5s vs reference max joint deg, mm, rotation deg 0.9386539020609383 5.031433407944207 0.7432352568537495
+J1: peak deg/s 1.8889 events 0 max abs error 0.7592 deg median final Nm -0.9890
+J2: peak deg/s 1.8889 events 0 max abs error 0.5565 deg median final Nm 0.5934
+J3: peak deg/s 0.4197 events 0 max abs error 0.2877 deg median final Nm 0.3077
+J4: peak deg/s 0.4197 events 0 max abs error 0.9387 deg median final Nm 0.9231
+J5: peak deg/s 2.0987 events 0 max abs error 0.3618 deg median final Nm 0.0464
+J6: peak deg/s 2.0987 events 0 max abs error 0.6727 deg median final Nm 0.1001
+J7: peak deg/s 1.2592 events 0 max abs error 0.6376 deg median final Nm 0.0952
+TX nearest JTC stamp within 5 ms. Timing overlap only, does not prove HW consumed individual frames.
+J1: TX repeated 100.0%, largest count step 0, time matches 989/989, within 1 code 0.0
+J2: TX repeated 100.0%, largest count step 0, time matches 989/989, within 1 code 0.0
+J3: TX repeated 100.0%, largest count step 0, time matches 989/989, within 1 code 100.0
+J4: TX repeated 100.0%, largest count step 0, time matches 989/989, within 1 code 0.0
+J5: TX repeated 100.0%, largest count step 0, time matches 989/989, within 1 code 0.0
+J6: TX repeated 100.0%, largest count step 0, time matches 989/989, within 1 code 0.0
+J7: TX repeated 100.0%, largest count step 0, time matches 989/989, within 1 code 0.0
+J4 ROS stamps after a raw change, latest two RX positions distinct: 0, ROS matches last RX position code: 0. Not a latency estimate.
+J6 ROS stamps after a raw change, latest two RX positions distinct: 0, ROS matches last RX position code: 0. Not a latency estimate.
+J1 ROS stamps after a raw change, latest two RX positions distinct: 0, ROS matches last RX position code: 0. Not a latency estimate.
+Plots and summary: /home/openarm/OpenArm_IK/OpenArm_Handoff/sim_reference/diagnostics/field/TEST_SYNTHETIC_l7pra916/ros/test_real
+Plots and summary: /home/openarm/OpenArm_IK/OpenArm_Handoff/sim_reference/diagnostics/field/TEST_SYNTHETIC_l7pra916/ros/test_real
+Files: /home/openarm/OpenArm_IK/OpenArm_Handoff/sim_reference/diagnostics/field/TEST_SYNTHETIC_l7pra916. Examine flags and physical observations before interpreting.
+Synthetic pipeline OK. This was not a field test or any measured payload.

@@ -1,0 +1,433 @@
+>> ros2 node list
+usage: ros2 node list [-h] [--spin-time SPIN_TIME] [-s] [--no-daemon] [-a]
+                      [-c]
+
+Output a list of available nodes
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --no-daemon           Do not spawn nor use an already running daemon
+  -a, --all             Display all nodes even hidden ones
+  -c, --count-nodes     Only display the number of nodes discovered
+>> ros2 action info
+usage: ros2 action info [-h] [-t] [-c] action_name
+
+Print information about an action
+
+positional arguments:
+  action_name       Name of the ROS action to get info (e.g. '/fibonacci')
+
+options:
+  -h, --help        show this help message and exit
+  -t, --show-types  Additionally show the action type
+  -c, --count       Only display the number of action clients and action
+                    servers
+>> ros2 topic pub
+usage: ros2 topic pub [-h] [--stdin] [-r N] [-p N] [-1 | -t TIMES]
+                      [-w WAIT_MATCHING_SUBSCRIPTIONS]
+                      [--max-wait-time-secs MAX_WAIT_TIME_SECS]
+                      [--keep-alive N] [-n NODE_NAME]
+                      [--qos-profile {unknown,default,system_default,sensor_data,services_default,parameters,parameter_events,action_status_default,best_available}]
+                      [--qos-depth N]
+                      [--qos-history {system_default,keep_last,keep_all,unknown}]
+                      [--qos-reliability {system_default,reliable,best_effort,unknown,best_available}]
+                      [--qos-durability {system_default,transient_local,volatile,unknown,best_available}]
+                      [--qos-liveliness {system_default,automatic,manual_by_topic,unknown,best_available}]
+                      [--qos-liveliness-lease-duration-seconds QOS_LIVELINESS_LEASE_DURATION_SECONDS]
+                      [--spin-time SPIN_TIME] [-s]
+                      topic_name message_type [values]
+
+Publish a message to a topic
+
+positional arguments:
+  topic_name            Name of the ROS topic to publish to (e.g. '/chatter')
+  message_type          Type of the ROS message (e.g. 'std_msgs/String')
+  values                Values to fill the message with in YAML format (e.g.
+                        'data: Hello World'), otherwise the message will be
+                        published with default values. You can use 'now'
+                        placeholder to get the current time and 'auto'
+                        placeholder to get a std_msgs.msg.Header with current
+                        time and empty frame_id.
+
+options:
+  -h, --help            show this help message and exit
+  --stdin               Read values from standard input
+  -r N, --rate N        Publishing rate in Hz (default: 1)
+  -p N, --print N       Only print every N-th published message (default: 1)
+  -1, --once            Publish one message and exit
+  -t TIMES, --times TIMES
+                        Publish this number of times and then exit
+  -w WAIT_MATCHING_SUBSCRIPTIONS, --wait-matching-subscriptions WAIT_MATCHING_SUBSCRIPTIONS
+                        Wait until finding the specified number of matching
+                        subscriptions. Defaults to 1 when using "-1"/"--
+                        once"/"--times", otherwise defaults to 0.
+  --max-wait-time-secs MAX_WAIT_TIME_SECS
+                        This sets the maximum wait time in seconds if --wait-
+                        until-matching-subscriptions is set. By default, this
+                        flag is not set meaning the subscriber will wait
+                        endlessly.
+  --keep-alive N        Keep publishing node alive for N seconds after the
+                        last msg (default: 0.1)
+  -n NODE_NAME, --node-name NODE_NAME
+                        Name of the created publishing node
+  --qos-profile {unknown,default,system_default,sensor_data,services_default,parameters,parameter_events,action_status_default,best_available}
+                        Quality of service preset profile to publish with
+                        (default: default)
+  --qos-depth N         Queue size setting to publish with (overrides depth
+                        value of --qos-profile option)
+  --qos-history {system_default,keep_last,keep_all,unknown}
+                        History of samples setting to publish with (overrides
+                        history value of --qos-profile option, default:
+                        keep_last)
+  --qos-reliability {system_default,reliable,best_effort,unknown,best_available}
+                        Quality of service reliability setting to publish with
+                        (overrides reliability value of --qos-profile option,
+                        default: Compatible profile with running endpoints )
+  --qos-durability {system_default,transient_local,volatile,unknown,best_available}
+                        Quality of service durability setting to publish with
+                        (overrides durability value of --qos-profile option,
+                        default: Compatible profile with running endpoints )
+  --qos-liveliness {system_default,automatic,manual_by_topic,unknown,best_available}
+                        Quality of service liveliness setting to publish with
+                        (overrides liveliness value of --qos-profile option
+  --qos-liveliness-lease-duration-seconds QOS_LIVELINESS_LEASE_DURATION_SECONDS
+                        Quality of service liveliness lease duration setting
+                        to publish with (overrides liveliness lease duration
+                        value of --qos-profile option
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+>> ros2 topic info
+usage: ros2 topic info [-h] [--spin-time SPIN_TIME] [-s] [--no-daemon]
+                       [--verbose]
+                       topic_name
+
+Print information about a topic
+
+positional arguments:
+  topic_name            Name of the ROS topic to get info (e.g. '/chatter')
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --no-daemon           Do not spawn nor use an already running daemon
+  --verbose, -v         Prints detailed information like the node name, node
+                        namespace, topic type, topic type hash, GUID, and QoS
+                        Profile of the publishers and subscribers to this
+                        topic
+>> ros2 topic echo
+usage: ros2 topic echo [-h] [--spin-time SPIN_TIME] [-s] [--no-daemon]
+                       [--qos-profile {unknown,default,system_default,sensor_data,services_default,parameters,parameter_events,action_status_default,best_available}]
+                       [--qos-depth N]
+                       [--qos-history {system_default,keep_last,keep_all,unknown}]
+                       [--qos-reliability {system_default,reliable,best_effort,unknown,best_available}]
+                       [--qos-durability {system_default,transient_local,volatile,unknown,best_available}]
+                       [--qos-liveliness {system_default,automatic,manual_by_topic,unknown,best_available}]
+                       [--qos-liveliness-lease-duration-seconds QOS_LIVELINESS_LEASE_DURATION_SECONDS]
+                       [--csv] [--field FIELD] [--full-length]
+                       [--truncate-length TRUNCATE_LENGTH] [--no-arr]
+                       [--no-str] [--flow-style] [--no-lost-messages] [--raw]
+                       [--filter FILTER_EXPR] [--once] [--timeout N]
+                       [--include-message-info]
+                       topic_name [message_type]
+
+Output messages from a topic
+
+positional arguments:
+  topic_name            Name of the ROS topic to listen to (e.g. '/chatter')
+  message_type          Type of the ROS message (e.g. 'std_msgs/msg/String')
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --no-daemon           Do not spawn nor use an already running daemon
+  --qos-profile {unknown,default,system_default,sensor_data,services_default,parameters,parameter_events,action_status_default,best_available}
+                        Quality of service preset profile to subscribe with
+                        (default: sensor_data)
+  --qos-depth N         Queue size setting to subscribe with (overrides depth
+                        value of --qos-profile option)
+  --qos-history {system_default,keep_last,keep_all,unknown}
+                        History of samples setting to subscribe with
+                        (overrides history value of --qos-profile option,
+                        default: keep_last)
+  --qos-reliability {system_default,reliable,best_effort,unknown,best_available}
+                        Quality of service reliability setting to subscribe
+                        with (overrides reliability value of --qos-profile
+                        option, default: Compatible profile with running
+                        endpoints )
+  --qos-durability {system_default,transient_local,volatile,unknown,best_available}
+                        Quality of service durability setting to subscribe
+                        with (overrides durability value of --qos-profile
+                        option, default: Compatible profile with running
+                        endpoints )
+  --qos-liveliness {system_default,automatic,manual_by_topic,unknown,best_available}
+                        Quality of service liveliness setting to subscribe
+                        with (overrides liveliness value of --qos-profile
+                        option
+  --qos-liveliness-lease-duration-seconds QOS_LIVELINESS_LEASE_DURATION_SECONDS
+                        Quality of service liveliness lease duration setting
+                        to subscribe with (overrides liveliness lease duration
+                        value of --qos-profile option
+  --csv                 Output all recursive fields separated by commas (e.g.
+                        for plotting). If --include-message-info is also
+                        passed, the following fields are prepended:
+                        source_timestamp, received_timestamp,
+                        publication_sequence_number,
+                        reception_sequence_number.
+  --field FIELD         Echo a selected field of a message. Use '.' to select
+                        sub-fields. For example, to echo the position field of
+                        a nav_msgs/msg/Odometry message: 'ros2 topic echo
+                        /odom --field pose.pose.position'
+  --full-length, -f     Output all elements for arrays, bytes, and string with
+                        a length > '--truncate-length', by default they are
+                        truncated after '--truncate-length' elements with
+                        '...''
+  --truncate-length TRUNCATE_LENGTH, -l TRUNCATE_LENGTH
+                        The length to truncate arrays, bytes, and string to
+                        (default: 128)
+  --no-arr              Don't print array fields of messages
+  --no-str              Don't print string fields of messages
+  --flow-style          Print collections in the block style (not available
+                        with csv format)
+  --no-lost-messages    Don't report when a message is lost
+  --raw                 Echo the raw binary representation
+  --filter FILTER_EXPR  Python expression to filter messages that are printed.
+                        Expression can use Python builtins as well as m (the
+                        message).
+  --once                Print the first message received and then exit.
+  --timeout N           Set a timeout in seconds for waiting
+  --include-message-info, -i
+                        Shows the associated message info.
+>> ros2 control list_controllers
+usage: ros2 control list_controllers [-h] [--spin-time SPIN_TIME] [-s]
+                                     [--claimed-interfaces]
+                                     [--required-state-interfaces]
+                                     [--required-command-interfaces]
+                                     [--chained-interfaces]
+                                     [--reference-interfaces]
+                                     [--exported-interfaces] [--verbose]
+                                     [-c CONTROLLER_MANAGER]
+                                     [--include-hidden-nodes] [--ros-args ...]
+
+Output the list of loaded controllers, their type and status
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --claimed-interfaces  List controller's claimed interfaces
+  --required-state-interfaces
+                        List controller's required state interfaces
+  --required-command-interfaces
+                        List controller's required command interfaces
+  --chained-interfaces  List interfaces that the controllers are chained to
+  --reference-interfaces
+                        List controller's exported references
+  --exported-interfaces
+                        List controller's exported state and reference
+                        interfaces
+  --verbose, -v         List controller's claimed interfaces, required state
+                        interfaces and required command interfaces
+  -c CONTROLLER_MANAGER, --controller-manager CONTROLLER_MANAGER
+                        Name of the controller manager ROS node (default:
+                        controller_manager)
+  --include-hidden-nodes
+                        Consider hidden nodes as well
+  --ros-args ...        Pass arbitrary arguments to the executable
+>> ros2 control list_hardware_interfaces
+usage: ros2 control list_hardware_interfaces [-h] [--spin-time SPIN_TIME] [-s]
+                                             [--verbose]
+                                             [-c CONTROLLER_MANAGER]
+                                             [--include-hidden-nodes]
+                                             [--ros-args ...]
+
+Output the list of available command and state interfaces
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --verbose, -v         List hardware interfaces and their data types
+  -c CONTROLLER_MANAGER, --controller-manager CONTROLLER_MANAGER
+                        Name of the controller manager ROS node (default:
+                        controller_manager)
+  --include-hidden-nodes
+                        Consider hidden nodes as well
+  --ros-args ...        Pass arbitrary arguments to the executable
+>> ros2 control list_hardware_components
+usage: ros2 control list_hardware_components [-h] [--spin-time SPIN_TIME] [-s]
+                                             [--verbose]
+                                             [-c CONTROLLER_MANAGER]
+                                             [--include-hidden-nodes]
+                                             [--ros-args ...]
+
+Output the list of available hardware components
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --verbose, -v         List hardware components with command and state
+                        interfaces along with their data types
+  -c CONTROLLER_MANAGER, --controller-manager CONTROLLER_MANAGER
+                        Name of the controller manager ROS node (default:
+                        controller_manager)
+  --include-hidden-nodes
+                        Consider hidden nodes as well
+  --ros-args ...        Pass arbitrary arguments to the executable
+>> ros2 param get
+usage: ros2 param get [-h] [--spin-time SPIN_TIME] [-s] [--no-daemon]
+                      [--include-hidden-nodes] [--hide-type] [--timeout N]
+                      node_name parameter_name
+
+Get parameter
+
+positional arguments:
+  node_name             Name of the ROS node
+  parameter_name        Name of the parameter
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --no-daemon           Do not spawn nor use an already running daemon
+  --include-hidden-nodes
+                        Consider hidden nodes as well
+  --hide-type           Hide the type information
+  --timeout N           Wait for N seconds until node becomes available
+                        (default 1 sec)
+>> ros2 param dump
+usage: ros2 param dump [-h] [--spin-time SPIN_TIME] [-s] [--no-daemon]
+                       [--include-hidden-nodes] [--timeout N]
+                       node_name
+
+Show all of the parameters of a node in a YAML file format
+
+positional arguments:
+  node_name             Name of the ROS node
+
+options:
+  -h, --help            show this help message and exit
+  --spin-time SPIN_TIME
+                        Spin time in seconds to wait for discovery (only
+                        applies when not using an already running daemon)
+  -s, --use-sim-time    Enable ROS simulation time
+  --no-daemon           Do not spawn nor use an already running daemon
+  --include-hidden-nodes
+                        Consider hidden nodes as well
+  --timeout N           Wait for N seconds until node becomes available
+                        (default 1 sec)
+>> ros2 launch
+usage: ros2 launch [-h] [-n] [-d] [-p | -s] [-a]
+                   [--launch-prefix LAUNCH_PREFIX]
+                   [--launch-prefix-filter LAUNCH_PREFIX_FILTER]
+                   package_name [launch_file_name] [launch_arguments ...]
+
+Run a launch file
+
+positional arguments:
+  package_name          Name of the ROS package which contains the launch file
+  launch_file_name      Name of the launch file
+  launch_arguments      Arguments to the launch file; '<name>:=<value>' (for
+                        duplicates, last one wins)
+
+options:
+  -h, --help            show this help message and exit
+  -n, --noninteractive  Run the launch system non-interactively, with no
+                        terminal associated
+  -d, --debug           Put the launch system in debug mode, provides more
+                        verbose output.
+  -p, --print, --print-description
+                        Print the launch description to the console without
+                        launching it.
+  -s, --show-args, --show-arguments
+                        Show arguments that may be given to the launch file.
+  -a, --show-all-subprocesses-output
+                        Show all launched subprocesses' output by overriding
+                        their output configuration using the
+                        OVERRIDE_LAUNCH_PROCESS_OUTPUT envvar.
+  --launch-prefix LAUNCH_PREFIX
+                        Prefix command, which should go before all
+                        executables. Command must be wrapped in quotes if it
+                        contains spaces (e.g. --launch-prefix 'xterm -e gdb
+                        -ex run --args').
+  --launch-prefix-filter LAUNCH_PREFIX_FILTER
+                        Regex pattern for filtering which executables the
+                        --launch-prefix is applied to by matching the
+                        executable name.
+>> python3 motion_recorder.py
+usage: motion_recorder.py [-h] --mode {real,mock} [--seconds SECONDS]
+                          [--output OUTPUT] [--no-plot]
+
+Read-only ROS 2 and SocketCAN capture for OpenArm. Plot only after capture.
+
+options:
+  -h, --help          show this help message and exit
+  --mode {real,mock}
+  --seconds SECONDS   Optional capture duration including ROS discovery
+  --output OUTPUT     Parent directory for each new session
+  --no-plot
+>> python3 ik_control_node.py
+usage: ik_control_node.py [-h] --mode {mock,real} [--execute] [--continuous]
+                          [--duration DURATION]
+
+Right J7 pose in world, XYZ metres and RPY degrees.
+
+options:
+  -h, --help           show this help message and exit
+  --mode {mock,real}
+  --execute
+  --continuous         After PASS wait for another target. Each real goal
+                       requires separate approval.
+  --duration DURATION
+>> python3 motion_analysis.py
+usage: motion_analysis.py [-h] [--side {right,left}] [--joint {1,2,3,4,5,6,7}]
+                          [--start START] [--end END]
+                          session
+
+Generate plots from an OpenArm recording without ROS, hardware, or a display.
+
+positional arguments:
+  session
+
+options:
+  -h, --help            show this help message and exit
+  --side {right,left}
+  --joint {1,2,3,4,5,6,7}
+  --start START
+  --end END
+>> python3 audit_mit_load.py
+usage: audit_mit_load.py [-h] --start START --end END [--urdf URDF]
+                         [--csv CSV]
+                         folder
+
+Offline right-arm MIT hypothesis and static load audit. No ROS or CAN I/O.
+
+positional arguments:
+  folder
+
+options:
+  -h, --help     show this help message and exit
+  --start START
+  --end END
+  --urdf URDF
+  --csv CSV      Optional new output file (will not overwrite)

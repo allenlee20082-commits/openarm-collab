@@ -1,0 +1,5 @@
+xacro regenerated real identical True 95877a2dc387320506455d9e63337be2050d4b7ba6e9ebed2e7833ac23cf819a
+xacro regenerated mock identical True c639f4f87269c75e722e0500cca691141293931fabd9a2cd046bd36ceeb289dd
+upstream yaml /home/openarm/openarm_ws/src/openarm_ros2/openarm_bringup/config/controllers/openarm_bimanual_controllers.yaml default 750
+controllers matches filtered config True
+controllers_100hz matches filtered config True

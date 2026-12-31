@@ -1,0 +1,52 @@
+test_config (test_arm_checks.Guards.test_config) ... ok
+test_no_send (test_arm_checks.Guards.test_no_send) ... PREVIEW world -> openarm_right_ee_base_link [0.01, -0.1525, 0.266, 0.0, 0.0, 0.0] 
+Right deg [0. 0. 0. 0. 0. 0. 0.] 
+Left deg [0. 0. 0. 0. 0. 0. 0.] 
+IK deg [-7.17563151e+00 -1.49527831e-14 -1.76485337e-16  1.71682185e+01
+ -1.71874011e-15  9.99258277e+00 -1.45594797e-14] seconds 17.978516411086012
+Check both arms, swept volume, calibration, sole command source and E-stop. Type MOVE e035f0: ok
+test_stale (test_arm_checks.Guards.test_stale) ... ok
+test_can_receive_and_latched_gap (test_arm_checks.MotionChecks.test_can_receive_and_latched_gap) ... ERROR
+test_can_worker_during_ros_wait (test_arm_checks.MotionChecks.test_can_worker_during_ros_wait) ... ok
+test_measured_A_fails_even_when_stable (test_arm_checks.MotionChecks.test_measured_A_fails_even_when_stable) ... Settled FK XYZ m [ 0.01547462 -0.15227378  0.26535361], worst joint error 1.54459 deg, position error 5.517285 mm, orientation error 1.851465 deg
+Settled FK XYZ m [ 0.01000001 -0.1525      0.26599966], worst joint error 1.54459 deg, position error 5.517285 mm, orientation error 1.851465 deg
+ok
+test_pass_required_for_next_goal (test_arm_checks.MotionChecks.test_pass_required_for_next_goal) ... PREVIEW world -> openarm_right_ee_base_link [0.01, -0.1525, 0.266, 0.0, 0.0, 0.0] 
+Right deg [0. 0. 0. 0. 0. 0. 0.] 
+Left deg [0. 0. 0. 0. 0. 0. 0.] 
+IK deg [-7.17563151e+00 -1.49527831e-14 -1.76485337e-16  1.71682185e+01
+ -1.71874011e-15  9.99258277e+00 -1.45594797e-14] seconds 17.978516411086012
+Settled FK XYZ m [ 0.01000001 -0.1525      0.26599973], worst joint error 0.00000 deg, position error 0.000268 mm, orientation error 0.000004 deg
+PASS
+PREVIEW world -> openarm_right_ee_base_link [0.02, -0.1525, 0.271, 0.0, 0.0, 0.0] 
+Right deg [-7.17563151e+00 -1.49527831e-14 -1.76485337e-16  1.71682185e+01
+ -1.71874011e-15  9.99258277e+00 -1.45594797e-14] 
+Left deg [0. 0. 0. 0. 0. 0. 0.] 
+IK deg [-9.20267426e+00 -1.52473065e-14 -2.38630392e-16  2.40047925e+01
+ -2.27851533e-15  1.48021149e+01 -1.45071005e-14] seconds 8.0
+Settled FK XYZ m [ 0.02000001 -0.1525      0.27099985], worst joint error 0.00000 deg, position error 0.000148 mm, orientation error 0.000003 deg
+PASS
+PREVIEW world -> openarm_right_ee_base_link [0.01, -0.1525, 0.266, 0.0, 0.0, 0.0] 
+Right deg [-8.05675867e+00 -1.52473065e-14 -2.38630392e-16  2.40047925e+01
+ -2.27851533e-15  1.48021149e+01 -1.45071005e-14] 
+Left deg [0. 0. 0. 0. 0. 0. 0.] 
+IK deg [-7.17608785e+00 -1.48933428e-14 -1.28650674e-16  1.71691400e+01
+ -1.75951577e-15  9.99305621e+00 -1.44874264e-14] seconds 8.0
+ok
+test_stable_window (test_arm_checks.MotionChecks.test_stable_window) ... ok
+test_independent_intervals (test_motion_recorder.RecorderTests.test_independent_intervals) ... ok
+test_kernel_timestamp (test_motion_recorder.RecorderTests.test_kernel_timestamp) ... ok
+test_same_message_and_joint_order (test_motion_recorder.RecorderTests.test_same_message_and_joint_order) ... ok
+
+======================================================================
+ERROR: test_can_receive_and_latched_gap (test_arm_checks.MotionChecks.test_can_receive_and_latched_gap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/openarm/OpenArm_IK/OpenArm_Handoff/sim_reference/test_arm_checks.py", line 67, in test_can_receive_and_latched_gap
+    rx.setsockopt(socket.SOL_SOCKET,TIMESTAMP,1)
+PermissionError: [Errno 1] Operation not permitted
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.140s
+
+FAILED (errors=1)

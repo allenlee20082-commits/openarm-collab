@@ -1,0 +1,43 @@
+Wed Dec 23 23:18:11 CST 2026
+2026-12-23T23:18:11.032023+08:00 domain 78
+can0 /sys/devices/pci0000:00/0000:00:14.0/usb1/1-10/1-10.2/1-10.2:1.0
+ifindex 26
+operstate up
+mtu 16
+device/../serial LAB_USB_CAN_SERIAL_B
+statistics/rx_packets 301168
+statistics/tx_packets 150584
+can1 /sys/devices/pci0000:00/0000:00:14.0/usb1/1-10/1-10.1/1-10.1:1.0
+ifindex 27
+operstate up
+mtu 16
+device/../serial LAB_USB_CAN_SERIAL_A
+statistics/rx_packets 301168
+statistics/tx_packets 150584
+NO VISIBLE ros2_control_node. Runtime binding UNKNOWN. Do not start for this check.
+26: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 16 qdisc pfifo_fast state UP mode DEFAULT group default qlen 10
+    link/can  promiscuity 0  allmulti 0 minmtu 16 maxmtu 16 
+    can state ERROR-ACTIVE restart-ms 0 
+	  bitrate 1000000 sample-point 0.747
+	  tq 5 prop-seg 63 phase-seg1 63 phase-seg2 43 sjw 21 brp 1
+	  gs_usb: tseg1 2..256 tseg2 2..128 sjw 1..128 brp 1..512 brp_inc 1
+	  clock 170000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-10.2:1.0 
+    RX:  bytes packets errors dropped  missed   mcast           
+       2409344  301168      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1204672  150584      0       0       0       0 
+27: can1: <NOARP,UP,LOWER_UP,ECHO> mtu 16 qdisc pfifo_fast state UP mode DEFAULT group default qlen 10
+    link/can  promiscuity 0  allmulti 0 minmtu 16 maxmtu 16 
+    can state ERROR-ACTIVE restart-ms 0 
+	  bitrate 1000000 sample-point 0.747
+	  tq 5 prop-seg 63 phase-seg1 63 phase-seg2 43 sjw 21 brp 1
+	  gs_usb: tseg1 2..256 tseg2 2..128 sjw 1..128 brp 1..512 brp_inc 1
+	  clock 170000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-10.1:1.0 
+    RX:  bytes packets errors dropped  missed   mcast           
+       2409344  301168      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1204672  150584      0       0       0       0 

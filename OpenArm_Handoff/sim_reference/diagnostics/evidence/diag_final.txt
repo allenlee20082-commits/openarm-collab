@@ -1,0 +1,15 @@
+test_cancel_request_does_not_confirm_stop (test_diag.Check.test_cancel_request_does_not_confirm_stop) ... ok
+test_earlier_j4_payload (test_diag.Check.test_earlier_j4_payload) ... ok
+test_fake_recv (test_diag.Check.test_fake_recv) ... ok
+test_limits_speed_time (test_diag.Check.test_limits_speed_time) ... ok
+test_mit_installed (test_diag.Check.test_mit_installed) ... ok
+test_one_bad_sample (test_diag.Check.test_one_bad_sample) ... ok
+test_receipt (test_diag.Check.test_receipt) ... ok
+test_speed_spike_is_not_a_position_excursion (test_diag.Check.test_speed_spike_is_not_a_position_excursion) ... ok
+test_synthetic_trace (test_diag.Check.test_synthetic_trace) ... ok
+test_window_20_samples_and_range (test_diag.Check.test_window_20_samples_and_range) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.021s
+
+OK

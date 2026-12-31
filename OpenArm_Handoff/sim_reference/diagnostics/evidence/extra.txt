@@ -1,0 +1,21 @@
+Gravity model finite difference dU/dq error Nm 3.9472525803496694e-09
+A n 8034 range 0.408578019 80.738575548 dt ms [ 9.406023    9.999104   10.25605572 10.470663  ]
+max abs output rad [0.12523338 0.00743874 0.00476843 0.29963186 0.003624   0.17439827
+ 0.0051499 ]
+B_y160 n 990 range 0.468457095 10.358418998 dt ms [ 9.583019    9.999958   10.20114076 10.324218  ]
+max abs output rad [1.59927130e-01 1.79141418e-02 2.53617144e-04 4.17504139e-01
+ 2.69102264e-03 2.57601372e-01 1.70403957e-02]
+Velocity peak intervals s [0.24000087 0.49987907 1.12982662]
+before_cmd median 0.10253453589446693 positive 28 negative 0
+before_meas median 0.010928469427230247 positive 14 negative 0
+before_lag median 0.0754224316848372 positive 27 negative 1
+before_effort median 0.06837606837606813 positive 26 negative 1
+during_cmd median 0.12820245743922642 positive 28 negative 0
+during_meas median 0.4589957159436655 positive 28 negative 0
+during_effort median -0.42393162393162953 positive 0 negative 28
+Jointly 21
+Synthetic J4 perturbation deg -1.0 IK changes deg [-7.28270055e-04  3.77208152e-06  3.17316403e-06 -9.98529602e-01
+  1.87317879e-06  7.52665039e-04  2.44817168e-06]
+Synthetic J4 perturbation deg 1.0 IK changes deg [ 2.10805247e-04 -1.18233208e-06 -3.95323524e-07  9.99574338e-01
+ -1.08292570e-06 -2.18762422e-04 -6.17694792e-07]
+Jerk jump across rest endpoints: acceleration discontinuous, no finite jerk bound

@@ -1,0 +1,4 @@
+J4 ROS stamps after a raw change, latest two RX positions distinct: 335, ROS matches last RX position code: 335. Not a latency estimate.
+J6 ROS stamps after a raw change, latest two RX positions distinct: 385, ROS matches last RX position code: 385. Not a latency estimate.
+J1 ROS stamps after a raw change, latest two RX positions distinct: 459, ROS matches last RX position code: 459. Not a latency estimate.
+Synthetic overlay pipeline OK. No actual TX inferred.

@@ -1,0 +1,9 @@
+repositories:
+  openarm_ros2:
+    type: git
+    url: https://github.com/enactic/openarm_ros2.git
+    version: 57576b7cfad25b0038eb0c3fdac97e1b20720688
+  openarm_description:
+    type: git
+    url: https://github.com/enactic/openarm_description.git
+    version: 1717c4fa8948cb8156fb1eea48307f5634a269e2

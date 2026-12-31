@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.log
+*.swp
+.env
+.env.*
+*.pem
+*.key
+motion_logs/
+diagnostics/field/
+diagnostics/path_plans/
+diagnostics/bin/
+build/
+install/
+log/
+runs/
